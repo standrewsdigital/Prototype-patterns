@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade-Calculator - Pattern</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../core/style.css" />
+    <link rel="stylesheet" href="style.css" />
+    
+  </head>
+  <body>
+    <div style="padding: 2rem; max-width: 1200px; margin: auto;">
+            <div class="calculator-panel">
+              <h3 class="calc-title">Grade requirements calculator</h3>
+              <p class="calc-subtitle">
+                Start typing to see all qualifications accepted for this course.
+              </p>
+
+              <div class="autocomplete-wrapper">
+                <label for="qual-search" class="visually-hidden"
+                  >Type the name of your qualification</label
+                >
+                <input
+                  type="search"
+                  id="qual-search"
+                  class="calc-input"
+                  placeholder="Type the name of your qualification"
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+    </div>
+  </body>
+</html>

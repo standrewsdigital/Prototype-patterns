@@ -1,0 +1,56 @@
+.bento-card {
+  background: rgba(248, 250, 252, 0.8);
+  backdrop-filter: blur(8px);
+  padding: 1.75rem;
+  border-radius: var(--border-radius);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  transition:
+    transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    background-color 0.3s ease;
+}
+
+.bento-card:is(:hover, :focus-visible) {
+  background: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 83, 155, 0.1);
+  border-color: #cbd5e1;
+}
+
+.bento-card h3 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  margin-block-start: 0;
+  margin-block-end: 0.5rem;
+}
+
+.bento-primary-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-block-end: 0.25rem;
+}
+
+.bento-secondary-value {
+  display: block;
+  font-size: 1rem;
+  color: #475569;
+}
+/* Wrapper Layouts */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+.info-panel {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: -6rem;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}

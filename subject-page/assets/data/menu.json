@@ -1,0 +1,37 @@
+{
+  "main": {
+    "title": "Main Menu",
+    "links": [
+      { "label": "Study", "hasSubMenu": true, "subMenuId": "study" },
+      { "label": "Subjects", "hasSubMenu": true, "subMenuId": "subjects" },
+      { "label": "Research", "hasSubMenu": true, "subMenuId": "research" },
+      { "label": "Alumni and supporters", "hasSubMenu": true, "subMenuId": "alumni" },
+      { "label": "About", "hasSubMenu": true, "subMenuId": "about" },
+      { "label": "Contact", "hasSubMenu": true, "subMenuId": "contact" }
+    ],
+    "secondaryLinks": [
+      { "label": "Current students" },
+      { "label": "Current postgraduate" },
+      { "label": "Staff" }
+    ]
+  },
+  "subMenus": {
+    "study": {
+      "title": "Study",
+      "links": [
+        { "label": "Find a course", "hasSubMenu": true },
+        { "label": "Apply for a programme", "hasSubMenu": true },
+        { "label": "Pay for your studies", "hasSubMenu": true },
+        { "label": "Find scholarships", "hasSubMenu": true },
+        { "label": "Find accommodation", "hasSubMenu": true },
+        { "label": "Experience St Andrews", "hasSubMenu": true }
+      ],
+      "secondaryLinks": [
+        { "label": "Undergraduate study" },
+        { "label": "Postgraduate study" },
+        { "label": "Postgraduate study" },
+        { "label": "[Part-time, summer, etc]" }
+      ]
+    }
+  }
+}

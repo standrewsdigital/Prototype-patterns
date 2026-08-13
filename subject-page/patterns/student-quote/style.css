@@ -1,0 +1,51 @@
+/* Student Quote */
+.student-quote {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  margin-block-start: 1.5rem;
+  margin-block-end: 2.5rem;
+  display: grid;
+  gap: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+@media (min-width: 768px) {
+  .student-quote {
+    grid-template-columns: 1fr max-content;
+    align-items: center;
+  }
+}
+
+.student-quote blockquote {
+  margin: 0;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.quote-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quote-author img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.quote-author-name {
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1.3;
+}
+
+.quote-author-location {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #64748b;
+}

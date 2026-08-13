@@ -1,0 +1,79 @@
+/* Call To Action Banner */
+.call-to-action-banner {
+  background-color: var(--primary-color, #00539b);
+  color: #ffffff;
+  padding: 4rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.call-to-action-banner .cta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .call-to-action-banner .cta-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+.cta-content h2 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  margin-block-start: 0;
+  margin-block-end: 1rem;
+}
+
+.cta-content p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-block-end: 1rem;
+}
+
+.cta-buttons {
+  margin-top: 2rem;
+}
+
+/* Contact Card in CTA */
+.cta-contact {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: var(--border-radius, 12px);
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.contact-card h3 {
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 0.5rem;
+}
+
+.contact-card p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.contact-card a {
+  color: #ffffff;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.contact-card a:hover {
+  text-decoration: none;
+  opacity: 0.8;
+}

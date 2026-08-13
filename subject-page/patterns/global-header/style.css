@@ -1,0 +1,44 @@
+/* Global Header Pattern */
+.global-header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem 0;
+}
+.header-content {
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 2rem);
+}
+.page-header {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 1rem 0;
+  background-color: var(--bg-body);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 2rem);
+}
+.main-header {
+  padding-block: 1rem;
+  background-color: var(--bg-body);
+  border-block-end: 2px solid #e5e7eb;
+  position: relative;
+  z-index: 50;
+}
+.logo {
+  height: 40px;
+}
+.main-header .logo {
+  height: 50px;
+  width: auto;
+}
+.subject-link {
+  font-weight: 700;
+  color: var(--primary-color);
+  font-size: 1.25rem;
+  text-decoration: none;
+}

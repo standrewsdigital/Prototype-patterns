@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Science - Subjects - University of St Andrews</title>
+    <!-- Modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <!-- Pattern Library CSS -->
+    <link rel="stylesheet" href="../patterns/global-header/style.css" />
+    <link rel="stylesheet" href="../patterns/breadcrumbs/style.css" />
+    <link rel="stylesheet" href="../patterns/page-layout/style.css" />
+    <link rel="stylesheet" href="../patterns/core/style.css" />
+    <link rel="stylesheet" href="../patterns/hamburger-menu/style.css" />
+    <link rel="stylesheet" href="../patterns/hero/style.css" />
+    <link rel="stylesheet" href="../patterns/buttons/style.css" />
+    <link rel="stylesheet" href="../patterns/bento-card/style.css" />
+    <link rel="stylesheet" href="../patterns/accordion/style.css" />
+    <link rel="stylesheet" href="../patterns/student-quote/style.css" />
+    <link rel="stylesheet" href="../patterns/call-to-action/style.css" />
+    <link rel="stylesheet" href="../patterns/grade-calculator/style.css" />
+    <link rel="stylesheet" href="../patterns/video-embed/style.css" />
+    <link rel="stylesheet" href="../patterns/list-group/style.css" />
+    <link rel="stylesheet" href="../patterns/footer/style.css" />
+    <!-- Page Layout CSS -->
+
+  </head>
+  <body>
+<header class="main-header">
+      <div class="header-container">
+        <!-- Hamburger Menu Button to open the menu -->
+        <button id="open-menu-btn" class="hamburger-menu hamburger-btn" aria-label="Open menu" aria-expanded="false">
+          <img src="../assets/images/bars.svg" alt="Menu" class="hamburger-icon" width="24" height="24">
+          <span class="menu-label">Menu</span>
+        </button>
+
+        <a href="#" aria-label="University of St Andrews home" class="logo-link">
+          <img
+            src="https://www.st-andrews.ac.uk/~cdn/dpl/1.27.5/images/furniture/logo-foundation.svg"
+            alt=""
+            class="logo"
+            width="200"
+            height="50"
+            decoding="async"
+          />
+        </a>
+
+        <!-- Placeholder for right side to balance flexbox if needed -->
+        <div class="header-right-placeholder"></div>
+      </div>
+    </header>
+
+    <div class="breadcrumbs-container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol class="breadcrumbs-list">
+          <li>
+            <a href="/">University</a>
+            <span class="separator" aria-hidden="true">></span>
+          </li>
+          <li>
+            <a href="/subjects/">Subjects</a>
+            <span class="separator" aria-hidden="true">></span>
+          </li>
+          <li><span aria-current="page">Computer science</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- HERO SECTION PATTERN -->
+    <div class="hero-wrapper">
+      <section class="hero">
+        <div class="hero-container hero-split">
+          <div class="hero-content">
+            <div class="hero-tags">
+              <span class="tag">Subject</span>
+            </div>
+            <h1>Computer Science</h1>
+            <p class="lead">
+              The University of St Andrews School of Computer Science champions ethical, sustainable, transparent, and human-centred approaches to computing. As technology, including artificial intelligence, grows more influential, so does the responsibility to use it well.
+            </p>
+            <div class="hero-buttons">
+              <button type="button" class="btn btn-primary">Register your interest</button>
+            </div>
+          </div>
+          <div class="hero-media">
+            <!-- NEW PATTERN: VIDEO EMBED -->
+                      <figure class="video-embed">
+                        <div class="video-container">
+                          <iframe 
+                            src="https://www.youtube-nocookie.com/embed/r6tQlFI6u4c?rel=0" 
+                            title="Computer Science community vibes at University of St Andrews" 
+                            allowfullscreen 
+                            referrerpolicy="strict-origin-when-cross-origin">
+                          </iframe>
+                        </div>
+                        <figcaption>
+                          <p>Find out more about the School of Computer Science community.</p>
+                        </figcaption>
+                      </figure>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="container">
+      <div class="page-content">
+        <div class="content-body centered-content">
+          <p>With us, you'll develop independent and critical thought valued by employers, gain the insight to ask tough questions, make informed decisions, and use teamwork to build solutions that benefit society.</p>
+          <p>The University of St Andrews School of Computer Science offers:</p>
+          <ul>
+            <li>World-leading research groups in AI, human-computer interaction, edge computing, and more</li>
+            <li>Strong industry links</li>
+            <li>Award-winning teaching and student support</li>
+            <li>Scholarships and other financial assistance</li>
+            <li>A collaborative community with small-group learning</li>
+            <li>Excellent graduate employability and global career paths</li>
+          </ul>
+
+          
+
+          <h2>Computer Science courses at the University of St Andrews</h2>
+
+          <!-- ACCORDION PATTERN -->
+          <div class="accordion">
+            <details class="accordion-item">
+              <summary class="accordion-summary">Undergraduate</summary>
+              <div class="accordion-content">
+                
+                <!-- NEW PATTERN: LIST GROUP -->
+                <div class="list-group">
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Computer Science</span>
+                    <span class="badge">BSc (Hons)</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Computer Science</span>
+                    <span class="badge">MSci (Hons)</span>
+                  </a>
+                </div>
+
+                <h4>Joint degree options</h4>
+                <p>The Computer Science BSc (Hons) can be taken with another subject as part of a joint degree.</p>
+
+                <h4>Supported pathways</h4>
+                <p>These courses provide supported entry into degree-level study for applicants who do not meet the minimum entry grades, but meet contextual criteria.</p>
+                <ul>
+                  <li>FE-HE Pathway to Science (pathway to BSc Hons)</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="accordion-item">
+              <summary class="accordion-summary">Postgraduate</summary>
+              <div class="accordion-content">
+                <div class="list-group">
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Artificial Intelligence</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Computer Science</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Computing and Information Technology</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Data-Intensive Analysis</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Human Computer Interaction</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Information Technology</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                  <a class="list-group-item" href="#">
+                    <span class="item-label">Software Engineering</span>
+                    <span class="badge">MSc</span>
+                  </a>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <!-- NEW PATTERN: BENTO GRID -->
+          <div class="bento-grid" style="margin-top: 4rem; margin-bottom: 4rem;">
+            <div class="bento-card">
+              <img src="https://www.st-andrews.ac.uk/~cdn/icons/laptop.svg" alt="" style="width: 48px; margin-bottom: 1rem;">
+              <h3 style="font-size: 1.1rem; color: var(--text-main); font-weight: 700; text-transform: none; margin-bottom: 1rem;">Third in the UK for Computer Science</h3>
+              <span class="bento-secondary-value">(Guardian University Guide 2026)</span>
+            </div>
+            <div class="bento-card">
+              <img src="https://www.st-andrews.ac.uk/~cdn/icons/test-tubes.svg" alt="" style="width: 48px; margin-bottom: 1rem;">
+              <h3 style="font-size: 1.1rem; color: var(--text-main); font-weight: 700; text-transform: none; margin-bottom: 1rem;">90% of research activity rated 3* or 4*</h3>
+              <span class="bento-secondary-value">Research Excellence Framework (REF 2021)</span>
+            </div>
+            <div class="bento-card">
+              <img src="https://www.st-andrews.ac.uk/~cdn/icons/people.svg" alt="" style="width: 48px; margin-bottom: 1rem;">
+              <h3 style="font-size: 1.1rem; color: var(--text-main); font-weight: 700; text-transform: none; margin-bottom: 1rem;">Silver Athena Swan award</h3>
+              <span class="bento-secondary-value">We're committed to creating an inclusive and welcoming environment. Learn more about <a href="https://www.st-andrews.ac.uk/computer-science/about/equality-diversity/our-environment/">how we aim to achieve fair and equal representation for all</a>.</span>
+            </div>
+          </div>
+
+          <!-- "Why Computer Science matters" section -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin-bottom: 2rem; align-items: center;">
+            <div>
+              <h2>Why Computer Science matters</h2>
+              <p>The world is changing fast with rapid advances in artificial intelligence and other technologies. Behind every breakthrough are people with the skill, curiosity, and imagination to make it happen.</p>
+              <p>Healthy societies need people who understand computer systems at their core, who can separate hype from reality, and who can use powerful tools responsibly, ethically, and intelligently.</p>
+              <p>At the University of St Andrews School of Computer Science we empower the responsible creators, innovators, and problem-solvers of tomorrow.</p>
+            </div>
+            <div>
+              <img src="../assets/images/st-salvators-quad.jpg" alt="St Salvators Quad" style="width: 100%; border-radius: var(--border-radius); box-shadow: 0 10px 30px rgba(0,0,0,0.2); object-fit: cover; aspect-ratio: 4/3;">
+            </div>
+          </div>
+          
+          <!-- NEW PATTERN: STUDENT QUOTE -->
+          <div style="margin-bottom: 4rem;">
+            <figure class="student-quote" style="margin-top: 0; margin-bottom: 1rem;">
+              <blockquote>
+                "My time at St Andrews sharpened my technical and research capabilities, directly enabling my transition to a hybrid role in data science, focused on cybersecurity, at Volvo Cars. The collaborative, multicultural environment of the University helped me to develop adaptability and leadership skills essential in global, cross-functional, cross-domain teams, such as mine."
+              </blockquote>
+              <figcaption class="quote-author">
+                <img src="https://www.st-andrews.ac.uk/develop-2/alumni-profiles/images/75b.jpg" alt="Anand Jagadeesh">
+                <div>
+                  <strong>Anand Jagadeesh</strong>
+                  <span style="display: block; font-size: 0.9em; color: var(--text-muted);">- MSc Artificial Intelligence graduate in 2022</span>
+                </div>
+              </figcaption>
+            </figure>
+            <p style="font-size: 0.9em; margin-top: 0;">Learn more about <a href="https://www.st-andrews.ac.uk/develop-2/alumni-profiles/bios/profile.php?profile=75">how studying at St Andrews prepared Anand for a new career</a></p>
+          </div>
+
+          <h2>Computer Science at the University of St Andrews</h2>
+          <!-- ACCORDION PATTERN -->
+          <div class="accordion" style="margin-bottom: 4rem;">
+            <details class="accordion-item">
+              <summary class="accordion-summary">What drives us</summary>
+              <div class="accordion-content">
+                <p>We believe in rigorous Computer Science: algorithms, data structures, software engineering, security, systems, computation, and critical thinking. These foundations don't go out of date, they evolve with you throughout your career.</p> 
+                <p>But we also embrace the best new technologies, and you'll use them and learn how to get the most from them by applying them to problems just like those you'll see later in your career. You'll explore cutting-edge artificial intelligence, including machine learning and constraint programming, and data science with a clear, grounded understanding of what they can do and where the limits should be.</p> 
+                <p>A world in which entire applications are produced by AI needs people who can understand, interrogate and verify that output.</p>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary class="accordion-summary">Future-proof careers</summary>
+              <div class="accordion-content">
+                <p>Computer Science is one of the most flexible, resilient, and rewarding career paths in the world. At St Andrews, we give you the skills needed for today's tech jobs and for the roles that will emerge as computing continues to evolve.</p> 
+                <p>Graduates from the School of Computer Science at St Andrews are building the future across countless sectors, including:</p> 
+                <ul> <li>AI and data science</li> <li>Software engineering</li> <li>Cybersecurity and defence</li> <li>Games</li> <li>Digital health</li> <li>UX and digital innovation</li> <li>Academia</li> </ul> 
+                <p>Wherever technology evolves, skilled computer scientists will always be needed to imagine, design, and guide what comes next.</p>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary class="accordion-summary">Our research strengths</summary>
+              <div class="accordion-content">
+                <p>University of St Andrews teaching staff and researchers work at the forefront of Computer Science, contributing to innovations that impact healthcare, sustainability, creative industries, cybersecurity, and much more.</p> 
+                <p>In the classroom, lab, or project space, you'll be taught by people who:</p> 
+                <ul> <li>solve real-world problems</li> <li>contribute to leading research</li> <li>challenge assumptions</li> <li>will help you grow as an independent thinker</li> </ul> 
+                <p>The School of Computer Science offers <a href="https://www.st-andrews.ac.uk/computer-science/prospective/pgr/">PhD, EngD and MRes</a> programmes. Research typically falls into one of five main themes:</p> 
+                <ul> <li><a href="https://www.st-andrews.ac.uk/computer-science/research/themes/ai/">artificial intelligence and symbolic computation</a></li> <li><a href="https://www.st-andrews.ac.uk/computer-science/research/themes/systems/">computer systems</a></li> <li><a href="https://sachi.wp.st-andrews.ac.uk/">human-computer interaction</a></li> <li><a href="https://www.st-andrews.ac.uk/computer-science/research/themes/programming-languages/">programming languages</a></li> <li><a href="https://www.st-andrews.ac.uk/computer-science/research/themes/health-informatics/">health informatics</a></li> <li><a href="https://www.st-andrews.ac.uk/computer-science/research/themes/responsible-sustainable-computing/">responsible and sustainable computing</a> </li> </ul> 
+                <p>To apply, you should first identify and contact a potential supervisor you would like to work with in your intended research area. Find out <a href="https://www.st-andrews.ac.uk/computer-science/prospective/pgr/how-to-apply/">how to apply</a>.</p>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary class="accordion-summary">How we support you</summary>
+              <div class="accordion-content">
+                <p>You'll join a diverse and welcoming community of students who love solving challenges, building things, and exploring ideas. At St Andrews, you'll find people who share your energy and curiosity and work in a friendly environment where everyone knows your name and where a walk on the beach is just a moment away.</p> 
+                <p>Through group projects, hackathons, internships, and industry-linked challenges, you'll develop the teamwork and communication skills that employers value most alongside lifelong friendships and professional networks.</p>
+              </div>
+            </details>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="call-to-action-banner">
+      <div class="container">
+        <div class="cta-grid">
+          <div class="cta-content">
+            <h2>Ready to study Computer Science at St Andrews?</h2>
+            <p>Think critically, create responsibly, and innovate boldly.</p> 
+            <p>Together, we'll shape technology that truly matters.</p> 
+            <div class="cta-buttons">
+              <button class="btn btn-primary" style="background-color: #fff; color: var(--primary-color);">Register your interest</button>
+            </div>
+          </div>
+          <div class="cta-contact">
+            <div class="contact-card">
+              <h3>Contact Us</h3>
+              <p><strong>Email</strong>: <a href="mailto:cs-enquiries@st-andrews.ac.uk">cs-enquiries@st-andrews.ac.uk</a><br />
+              <strong>Phone</strong>: <a href="tel:+441334461631">+44 (0)1334 461631</a></p> 
+              <p><a href="https://www.st-andrews.ac.uk/computer-science/">School of Computer Science</a><br />
+              Jack Cole Building<br />
+              North Haugh<br />
+              St Andrews, KY16 9SX</p> 
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <img src="../assets/images/crest.svg" alt="University of St Andrews" class="footer-logo" width="50" height="50">
+          <p>University of St Andrews is a charity registered in Scotland, No: SC013532.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Study</h4>
+          <ul class="footer-links">
+            <li><a href="#">Study at St Andrews</a></li>
+            <li><a href="#">Subjects</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Terms and conditions</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Full Screen Navigation Menu -->
+    <dialog id="nav-overlay" class="nav-overlay" closedby="any" aria-label="Main Navigation">
+          <div class="nav-container">
+            
+            <!-- Header -->
+            <header class="nav-header">
+              <div class="logo-container">
+                <img src="../assets/images/crest.svg" alt="University of St Andrews Crest" class="crest">
+              </div>
+              <button id="close-menu-btn" class="close-btn" aria-label="Close menu">
+                <img src="../assets/images/xmark.svg" alt="Close" class="close-icon" width="24" height="24">
+              </button>
+            </header>
+    
+            <!-- Search Bar -->
+            <div class="nav-search-container">
+              <div class="search-input-wrapper">
+                <input type="text" placeholder="What are you looking for?" class="search-input" aria-label="Search">
+              </div>
+              <button class="search-btn">
+                Search
+                <img src="../assets/images/search.svg" alt="Search Icon" class="search-icon">
+              </button>
+            </div>
+    
+            <!-- Dynamic Content Area -->
+            <div id="menu-content" class="menu-content">
+              <!-- Rendered via JS -->
+            </div>
+    
+          </div>
+        </dialog>
+
+    <script src="../patterns/hamburger-menu/script.js" data-menu-path="../assets/data/menu.json" defer></script>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+.hero-wrapper {
+  background-color: #e6ebf0;
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.6) 0%, #ffffff 100%), url('../../assets/images/st-salvators-quad.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero {
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: clamp(1.5rem, 5vw, 4rem);
+  padding-block: clamp(4rem, 8vw, 6rem);
+}
+
+.hero-content {
+  padding-bottom: 3rem;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  color: var(--text-heading);
+  margin-block-start: 1rem;
+  margin-block-end: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  color: #475569;
+  line-height: 1.7;
+  max-width: 650px;
+  margin-block-end: 2.5rem;
+}
+
+.tag {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-inline-end: 0.5rem;
+  margin-block-end: 0.5rem;
+}
+
+.hero-container {
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+
+/* Hero Tags */
+.hero-tags {
+  display: flex;
+  gap: 0.75rem;
+  margin-block-end: 1.25rem;
+}
+
+.tag {
+  background-color: var(--primary-color);
+  color: white;
+  padding-block: 0.4rem;
+  padding-inline: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+
+.hero-subheading {
+  display: block;
+  font-size: 0.6em;
+  margin-block-start: 0.5rem;
+  color: #333333;
+}
+
+
+/* Hero Split Variant */
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .hero-split {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+  .hero-split .hero-content {
+    padding-bottom: 0;
+  }
+}
+
+.hero-media {
+  width: 100%;
+}
+
+.hero-media .video-embed {
+  margin: 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.hero-media > img {
+  width: 100%;
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}

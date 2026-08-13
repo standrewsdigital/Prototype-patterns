@@ -1,0 +1,68 @@
+/* Core Variables & Resets */
+:root {
+  --link-color: #00539b;
+  --primary-color: #00539b;
+  --secondary-color: #00aeef;
+  --accent-color: #00853f;
+  --text-main: #333333;
+  --text-heading: #202024;
+  --bg-body: #ffffff;
+  --bg-card: #ffffff;
+  --border-radius: 16px;
+  --transition: all 0.3s ease;
+  --container-width: 1500px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  color: var(--text-main);
+  background-color: var(--bg-body);
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-heading);
+  margin-block-start: 2rem;
+  margin-block-end: 1rem;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 2rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+
+
+/* Global links */
+a { color: var(--link-color); }
+a:hover { text-decoration: underline; }
